@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<div class="formpage"><div class="eyebrow">TRUSTED CIRCLE</div><h1>Edit contact</h1><form method="post" class="formcard">{% csrf_token %}{{ form.as_p }}<button class="btn primary">Update contact</button><a class="btn ghost" href="{% url 'contacts' %}">Cancel</a></form></div>{% endblock %}
